@@ -4,7 +4,7 @@ An animated wedding invitation sent as a link: a 3D envelope with a wax seal ope
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-black) ![React](https://img.shields.io/badge/React-19-blue) ![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178c6) ![Deploy](https://img.shields.io/badge/Deploy-GitHub%20Pages-black)
 
-**Live demo:** [firestone82.github.io/WeddingInvitation](https://firestone82.github.io/WeddingInvitation/) ([English](https://firestone82.github.io/WeddingInvitation/en/))
+**Live demo:** [firestone82.github.io/wedding-invitation](https://firestone82.github.io/wedding-invitation/) ([English](https://firestone82.github.io/wedding-invitation/en/))
 
 ## About
 
@@ -152,7 +152,7 @@ The demo photos are captioned "Ilustrační foto / Illustration photo" to make c
 
 `npm run build` writes the whole site to `out/`: the root page, one folder per language, and the photos, music and pictures with a version stamp in their links so browsers and CDNs fetch fresh files after every change.
 
-**GitHub Pages** is set up in `.github/workflows/deploy.yml`: every push to `master` type-checks, builds and publishes the site; pull requests are only built. The workflow sets the base path (e.g. `/WeddingInvitation`) automatically. One-time setup: **Settings → Pages → Source: GitHub Actions**. The site then appears at `https://<user>.github.io/<repo>/`.
+**GitHub Pages** is set up in `.github/workflows/deploy.yml`: every push to `master` type-checks, builds and publishes the site; pull requests are only built. The workflow sets the base path (e.g. `/wedding-invitation`) automatically. One-time setup: **Settings → Pages → Source: GitHub Actions**. The site then appears at `https://<user>.github.io/<repo>/`.
 
 **Any other host** (nginx, Netlify, …): run `npm run build` and upload the contents of `out/`. For a subfolder instead of the domain root, build with `BASE_PATH=/subfolder npm run build`. `SITE_URL=https://example.com` makes link previews use absolute addresses.
 
@@ -194,3 +194,7 @@ scripts/
 ## Credits
 
 Demo photos are illustration photos from [Pexels](https://www.pexels.com/search/pre%20wedding/) (Pexels License), see [public/photos/CREDITS.md](public/photos/CREDITS.md). The music-box tune is original and free to use. Fonts from Google Fonts under the SIL Open Font License.
+
+## License
+
+[MIT](LICENSE) for the code and the music-box tune. The demo photos and the fonts keep the licenses named under Credits.
